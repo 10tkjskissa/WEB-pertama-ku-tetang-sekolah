@@ -1,2 +1,2 @@
-# WEB-pertama-ku-tetang-sekolah
-WEB yg berikan tentang skolah ku. SKISSA dan kelas 10 TKJ
+# Website-Resmi-10TKJ
+Skissa 10TKJ
